@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>Website-Projekt 7D</title>
+
+		<link rel="stylesheet" href="../dist/reset.css">
+		<link rel="stylesheet" href="../dist/reveal.css">
+		<link rel="stylesheet" href="../dist/theme/sky.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="../plugin/highlight/monokai.css">
+
+		 <style>
+      .reveal .slides section { text-align: left; }
+      .reveal h1 { font-size: 1.6em; text-transform: none; }
+      .reveal h2 { font-size: 1.25em; text-transform: none; }
+      .reveal h3 { font-size: 1.05em; text-transform: none; }
+      .reveal .kicker {
+        display: block;
+        font-size: 0.55em;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: #6b7280;
+        margin-bottom: 0.4em;
+      }
+      .reveal .title-slide h1 { font-size: 2.0em; }
+      .reveal .title-slide .meta { margin-top: 1.5em; font-size: 0.7em; color: #4b5563; }
+      .reveal .warning { color: #b91c1c; font-weight: 700; }
+      .reveal table { margin: 0.5em 0; font-size: 0.7em; }
+      .reveal table th { background: #1f2937; color: #fff; }
+      .reveal ol, .reveal ul { margin-left: 1em; }
+      .reveal .img-note {
+        display: block;
+        font-size: 0.55em;
+        color: #9ca3af;
+        font-style: italic;
+        margin-top: 0.5em;
+      }
+      .footer-org {
+        position: absolute;
+        bottom: 0.4em;
+        left: 1em;
+        font-size: 0.45em;
+        color: #9ca3af;
+        letter-spacing: 0.05em;
+      }
+      .definitionBox{
+        background-color: lightblue; 
+        border:1px solid; 
+        border-color: #1f2937; 
+        border-radius: 0.1em;
+      }
+    </style>
+
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section>
+              		<span class="kicker">Website-Projekt</span>
+					<h1>Schule mit Courage</h1>
+					<p>Wir brauchen:</p>
+					<ul>
+						<li>Laptops</li>
+						<li>Zugang Laptops</li>
+						<li>Zugang Schulcloud</li>
+					</ul>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Einführung HTML und CSS</h2>
+					<p>Auftrag: Schreibe einen kleinen Absatz in deine Weihnachtswebsite.</p>
+					<pre>
+						<code data-trim data-line-numbers>
+							<p>Hier kannst du einfachen Text einfügen. 
+								Es wird immer als Absatz angezeigt. Du musst auf die HTML-Tags achten!</p>
+						</code>
+					</pre>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Einführung HTML und CSS</h2>
+					<p>Auftrag: Eerstelle eine Tabelle auf deiner Weihnachtswebsite.</p>
+					<pre>
+						<code data-trim data-line-numbers>
+							<table>
+								<tr>
+									<th>Wer?</th>
+									<th>Geschenk?</th>
+								</tr>
+								<tr>
+									<td>Hr.Pews</td>
+									<td>3D-Drucker</td>
+								</tr>
+								<tr>
+									<td>Fr.Salzwedel</td>
+									<td>Sportschuhe</td>
+								</tr>
+							</table>
+						</code>
+					</pre>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Einführung HTML und CSS</h2>
+					<p>Auftrag: Füge ein Bild ein.</p>
+					<p>Du kannst Bilder aus dem Internet direkt verlinken. Achte auf das Copyright!</p>
+					<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Jonathan_G_Meath_portrays_Santa_Claus.jpg?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" width="100px" />
+					<pre>
+						<code data-trim data-line-numbers>
+							<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Jonathan_G_Meath_portrays_Santa_Claus.jpg?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" width="100px" />
+						</code>
+					</pre>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Einführung HTML und CSS</h2>
+					<p>Auftrag: Füge ein Bild ein.</p>
+					<p>Du kannst Bilder aus deinem Website-Ordner verlinken. Achte auf das Copyright!</p>
+					<img src="../img/2026_27/Jonathan_G_Meath_portrays_Santa_Claus.jpg" width="100px" />
+					<pre>
+						<code data-trim data-line-numbers>
+							<img src="../img/2026_27/Jonathan_G_Meath_portrays_Santa_Claus.jpg" width="100px" />
+						</code>
+					</pre>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Einführung HTML und CSS</h2>
+					<p>Auftrag: Ändere die Textfarbe deiner Absätze mit CSS.</p>
+					<p>Diese Information musst du in den HEAD schreiben.</p>
+					<pre>
+						<code data-trim data-line-numbers>
+							<head>
+								<style>
+									p {
+										color: red;
+									}
+								</style>
+							</head>
+						</code>
+					</pre>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Einführung HTML und CSS</h2>
+					<p>Auftrag: Ändere die Hintergrundfarbe mit CSS.</p>
+					<p>Diese Information musst du in den HEAD schreiben.</p>
+					<pre>
+						<code data-trim data-line-numbers>
+							<head>
+								<style>
+									body {
+										background-color: coral;
+									}
+								</style>
+							</head>
+						</code>
+					</pre>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Einführung HTML und CSS</h2>
+					<p>Auftrag: Setze einen Link zum Weihnachtsmann auf deine Website.</p>
+					<pre>
+						<code data-trim data-line-numbers>
+							<p>
+								<a href="https://www.weihnachtshaus-himmelpfort.de/weihnachtsmann">
+									Hier geht's zum Weihnachtsmann!
+								</a>
+							</p>
+						</code>
+					</pre>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Einführung HTML und CSS</h2>
+					<p>Auftrag: Gestalte deine Website nun mit eigenen Elementen.</p>
+					<ul>
+						<li>Text</li>
+						<li>Änderung der Farbe</li>
+						<li>Bilder</li>
+					</ul>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Haltung zeigen!</h2>
+					<p>Auftrag: Gestalte eine Website für eine öffentliche Ausstellung!</p>
+					<ul>
+						<li>Acht Themen</li>
+						<li>Eine Website pro Thema</li>
+						<li>Alle sollen verstehen, nachdenken und konkrete Möglichkeiten zum Handeln kennenlernen.</li>
+					</ul>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Haltung zeigen!</h2>
+					<p>Gruppenauftrag 1 | Verstehen</p>
+					<ul>
+						<li>Erklärt euren Begriff in eigenen Worten.</li>
+						<li>Arbeitet mindestens zwei Ursachen oder Vorurteile heraus.</li>
+						<li>Zeigt, wo Diskriminierung im Alltag vorkommt.</li>
+						<li>Erklärt Folgen für Betroffene und Gesellschaft.</li>
+						<li>Stellt einen Bezug zu Artikel 1 und 3 des Grundgesetzes her.</li>
+					</ul>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Haltung zeigen!</h2>
+					<p>Gruppenauftrag 2 | Perspektiven wechseln</p>
+					<ul>
+						<li>Entwickelt eine realistische, erfundene Alltagssituation. Stellt sie als
+						Comic, Dialog oder Illustration dar.</li>
+						<li>Was könnte die betroffene Person empfinden und benötigen?</li>
+						<li>Welche Annahmen könnten das diskriminierende Verhalten erklären,
+						ohne es zu entschuldigen?</li>
+						<li>Warum könnten Beobachtende schweigen?</li>
+					</ul>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Haltung zeigen!</h2>
+					<p>Gruppenauftrag 3 | Verantwortung übernehmen</p>
+					<ul>
+						<li>Was kann ich tun? Was sollte ich tun – und warum?</li>
+						<li>Was passiert, wenn niemand eingreift?</li>
+						<li>Entwickelt mindestens fünf konkrete Handlungsmöglichkeiten, drei
+							Reaktionssätze und zwei umsetzbare Vorschläge für unsere Schule.</li>
+						<li>Nennt eine geeignete Anlaufstelle für Betroffene.</li>
+					</ul>
+				</section>
+				<section>
+					<span class="kicker">Website-Projekt</span>
+					<h2>Haltung zeigen!</h2>
+					<p>Gestaltungstipps für die Website</p>
+					<ul>
+						<li>Große Überschrift und eigener Slogan</li>
+						<li>Kurze Texte, klare Struktur, gut lesbare Schrift</li>
+						<li>Mindestens eine selbst gestaltete Illustration einbinden (z.B. per Foto)
+						<li>Harmonische Farben und mindestens zwei Quellen (als Links)</li>
+						<li>Abschließende Frage an die Leser:innen</li>
+						<li>Keine abwertenden Darstellungen ohne Einordnung.</li>
+					</ul>
+				</section>
+			</section>	
+			
+			</div>
+		</div>
+
+		<script src="../dist/reveal.js"></script>
+		<script src="../plugin/notes/notes.js"></script>
+		<script src="../plugin/markdown/markdown.js"></script>
+		<script src="../plugin/highlight/highlight.js"></script>
+		
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+			});
+		</script>
+	</body>
+</html>
